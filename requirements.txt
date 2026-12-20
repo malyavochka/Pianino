@@ -1,0 +1,4 @@
+flask
+mido
+requests
+gunicorn
